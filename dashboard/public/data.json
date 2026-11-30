@@ -787,49 +787,6 @@
   },
   {
     "id": 54,
-    "role": "ML Engineer",
-    "level": "Mid",
-    "city": "Chennai",
-    "month": 12,
-    "salary": 20.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Machine Learning Engineer",
-    "company": "AVE-Promagne Business Solutions LLP",
-    "url": "https://www.adzuna.in/details/4493479601?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 55,
-    "role": "ML Engineer",
-    "level": "Mid",
-    "city": "India",
-    "month": 4,
-    "salary": 30.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Machine Learning Engineer",
-    "company": "Carsome",
-    "url": "https://www.adzuna.in/details/3038221909?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 56,
-    "role": "ML Engineer",
-    "level": "Mid",
-    "city": "Mumbai",
-    "month": 12,
-    "salary": 15.0,
-    "skills": [
-      "Git",
-      "PyTorch/TensorFlow"
-    ],
-    "title": "Machine Learning Engineer",
-    "company": "Quantiphi Inc.",
-    "url": "https://www.adzuna.in/details/1368669287?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 57,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "India",
@@ -843,7 +800,7 @@
     "url": "https://www.adzuna.in/details/5902287079?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 58,
+    "id": 55,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "India",
@@ -857,7 +814,7 @@
     "url": "https://www.adzuna.in/details/5977570759?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 59,
+    "id": 56,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Coimbatore",
@@ -871,7 +828,7 @@
     "url": "https://www.adzuna.in/details/5962476667?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 60,
+    "id": 57,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Bangalore",
@@ -887,7 +844,7 @@
     "url": "https://www.adzuna.in/details/5976364638?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 61,
+    "id": 58,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Pune",
@@ -901,7 +858,7 @@
     "url": "https://www.adzuna.in/details/5916866370?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 62,
+    "id": 59,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Mumbai",
@@ -915,7 +872,7 @@
     "url": "https://www.adzuna.in/details/4803838914?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 63,
+    "id": 60,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Bangalore",
@@ -929,21 +886,7 @@
     "url": "https://www.adzuna.in/details/4493479600?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 64,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "Bangalore",
-    "month": 7,
-    "salary": 20.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "Kaplan",
-    "url": "https://www.adzuna.in/details/2318122072?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 65,
+    "id": 61,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "India",
@@ -957,7 +900,21 @@
     "url": "https://www.adzuna.in/details/5120471599?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 66,
+    "id": 62,
+    "role": "Data Scientist",
+    "level": "Senior",
+    "city": "Bangalore",
+    "month": 7,
+    "salary": 20.0,
+    "skills": [
+      "Python"
+    ],
+    "title": "Data Scientist",
+    "company": "Kaplan",
+    "url": "https://www.adzuna.in/details/2318122072?utm_medium=api&utm_source=7f74c8e5"
+  },
+  {
+    "id": 63,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Bangalore",
@@ -971,7 +928,7 @@
     "url": "https://www.adzuna.in/details/5970285569?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 67,
+    "id": 64,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "India",
@@ -986,7 +943,7 @@
     "url": "https://www.adzuna.in/details/2461074337?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 68,
+    "id": 65,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Pune",
@@ -1000,7 +957,7 @@
     "url": "https://www.adzuna.in/details/2349832292?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 69,
+    "id": 66,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Pune",
@@ -1015,7 +972,7 @@
     "url": "https://www.adzuna.in/details/2927156051?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 70,
+    "id": 67,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Bangalore",
@@ -1029,7 +986,7 @@
     "url": "https://www.adzuna.in/details/2536790415?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 71,
+    "id": 68,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Delhi NCR",
@@ -1043,7 +1000,7 @@
     "url": "https://www.adzuna.in/details/5890494566?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 72,
+    "id": 69,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Bangalore",
@@ -1057,7 +1014,7 @@
     "url": "https://www.adzuna.in/details/2992079462?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 73,
+    "id": 70,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Hyderabad",
@@ -1071,7 +1028,7 @@
     "url": "https://www.adzuna.in/details/5255506987?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 74,
+    "id": 71,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Bangalore",
@@ -1089,7 +1046,7 @@
     "url": "https://www.adzuna.in/details/5905444031?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 75,
+    "id": 72,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Bangalore",
@@ -1103,7 +1060,7 @@
     "url": "https://www.adzuna.in/details/5944445238?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 76,
+    "id": 73,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Delhi NCR",
@@ -1117,21 +1074,7 @@
     "url": "https://www.adzuna.in/details/5925676284?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 77,
-    "role": "Data Scientist",
-    "level": "Fresher",
-    "city": "Bangalore",
-    "month": 9,
-    "salary": 24.0,
-    "skills": [
-      "RAG Pipelines"
-    ],
-    "title": "Data Scientist",
-    "company": "Hashone careers",
-    "url": "https://www.adzuna.in/details/5404307320?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 78,
+    "id": 74,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Hyderabad",
@@ -1144,5 +1087,19 @@
     "title": "Data scientist",
     "company": "SocialPrachar.com",
     "url": "https://www.adzuna.in/details/2773784069?utm_medium=api&utm_source=7f74c8e5"
+  },
+  {
+    "id": 75,
+    "role": "Data Scientist",
+    "level": "Fresher",
+    "city": "Bangalore",
+    "month": 9,
+    "salary": 24.0,
+    "skills": [
+      "RAG Pipelines"
+    ],
+    "title": "Data Scientist",
+    "company": "Hashone careers",
+    "url": "https://www.adzuna.in/details/5404307320?utm_medium=api&utm_source=7f74c8e5"
   }
 ]
