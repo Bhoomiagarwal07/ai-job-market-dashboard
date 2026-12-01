@@ -89,20 +89,6 @@
   {
     "id": 6,
     "role": "AI Engineer",
-    "level": "Mid",
-    "city": "Bangalore",
-    "month": 11,
-    "salary": 25.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "AI Engineer",
-    "company": "Scalio",
-    "url": "https://www.adzuna.in/details/5982295973?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 7,
-    "role": "AI Engineer",
     "level": "Senior",
     "city": "Mumbai",
     "month": 5,
@@ -115,7 +101,7 @@
     "url": "https://www.adzuna.in/details/5743210191?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 8,
+    "id": 7,
     "role": "AI Engineer",
     "level": "Mid",
     "city": "Hyderabad",
@@ -129,7 +115,7 @@
     "url": "https://www.adzuna.in/details/5944445271?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 9,
+    "id": 8,
     "role": "AI Engineer",
     "level": "Mid",
     "city": "India",
@@ -144,51 +130,7 @@
     "url": "https://www.adzuna.in/details/5922054368?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 10,
-    "role": "AI Engineer",
-    "level": "Mid",
-    "city": "Bangalore",
-    "month": 11,
-    "salary": 16.0,
-    "skills": [
-      "Python",
-      "Hugging Face"
-    ],
-    "title": "AI Engineer",
-    "company": "Supaboard",
-    "url": "https://www.adzuna.in/details/5496729188?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 11,
-    "role": "AI Engineer",
-    "level": "Mid",
-    "city": "Pune",
-    "month": 6,
-    "salary": 30.0,
-    "skills": [
-      "Python",
-      "Git"
-    ],
-    "title": "AI Engineer",
-    "company": "Antal International",
-    "url": "https://www.adzuna.in/details/5756865489?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 12,
-    "role": "AI Engineer",
-    "level": "Mid",
-    "city": "Chennai",
-    "month": 4,
-    "salary": 30.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "AI Engineer",
-    "company": "BigRio",
-    "url": "https://www.adzuna.in/details/5136197762?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 13,
+    "id": 9,
     "role": "GenAI Engineer",
     "level": "Mid",
     "city": "India",
@@ -202,7 +144,7 @@
     "url": "https://www.adzuna.in/details/5314054003?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 14,
+    "id": 10,
     "role": "GenAI Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -216,7 +158,7 @@
     "url": "https://www.adzuna.in/details/5980718365?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 15,
+    "id": 11,
     "role": "GenAI Engineer",
     "level": "Mid",
     "city": "Hyderabad",
@@ -233,7 +175,7 @@
     "url": "https://www.adzuna.in/details/5776016487?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 16,
+    "id": 12,
     "role": "GenAI Engineer",
     "level": "Senior",
     "city": "India",
@@ -248,7 +190,7 @@
     "url": "https://www.adzuna.in/details/5657222651?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 17,
+    "id": 13,
     "role": "GenAI Engineer",
     "level": "Fresher",
     "city": "Pune",
@@ -264,7 +206,7 @@
     "url": "https://www.adzuna.in/details/5934869953?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 18,
+    "id": 14,
     "role": "GenAI Engineer",
     "level": "Mid",
     "city": "Gandhinagar",
@@ -278,7 +220,7 @@
     "url": "https://www.adzuna.in/details/4903624441?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 19,
+    "id": 15,
     "role": "GenAI Engineer",
     "level": "Senior",
     "city": "Chennai",
@@ -292,7 +234,7 @@
     "url": "https://www.adzuna.in/details/5342849401?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 20,
+    "id": 16,
     "role": "GenAI Engineer",
     "level": "Senior",
     "city": "India",
@@ -306,7 +248,7 @@
     "url": "https://www.adzuna.in/details/5447797248?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 21,
+    "id": 17,
     "role": "GenAI Engineer",
     "level": "Mid",
     "city": "India",
@@ -320,7 +262,7 @@
     "url": "https://www.adzuna.in/details/5899028860?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 22,
+    "id": 18,
     "role": "GenAI Engineer",
     "level": "Senior",
     "city": "India",
@@ -334,7 +276,7 @@
     "url": "https://www.adzuna.in/details/5804689233?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 23,
+    "id": 19,
     "role": "GenAI Engineer",
     "level": "Senior",
     "city": "India",
@@ -353,7 +295,7 @@
     "url": "https://www.adzuna.in/details/5922057125?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 24,
+    "id": 20,
     "role": "GenAI Engineer",
     "level": "Mid",
     "city": "Hyderabad",
@@ -367,7 +309,7 @@
     "url": "https://www.adzuna.in/details/5656044165?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 25,
+    "id": 21,
     "role": "GenAI Engineer",
     "level": "Senior",
     "city": "Mumbai",
@@ -382,7 +324,7 @@
     "url": "https://www.adzuna.in/details/5953121142?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 26,
+    "id": 22,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Delhi NCR",
@@ -398,7 +340,7 @@
     "url": "https://www.adzuna.in/details/3175702626?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 27,
+    "id": 23,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -412,7 +354,7 @@
     "url": "https://www.adzuna.in/details/4514376236?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 28,
+    "id": 24,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -426,7 +368,7 @@
     "url": "https://www.adzuna.in/details/3987216053?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 29,
+    "id": 25,
     "role": "ML Engineer",
     "level": "Senior",
     "city": "Pune",
@@ -440,7 +382,7 @@
     "url": "https://www.adzuna.in/details/5916869366?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 30,
+    "id": 26,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Chennai",
@@ -454,7 +396,7 @@
     "url": "https://www.adzuna.in/details/4708090721?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 31,
+    "id": 27,
     "role": "ML Engineer",
     "level": "Fresher",
     "city": "India",
@@ -468,7 +410,7 @@
     "url": "https://www.adzuna.in/details/5889544216?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 32,
+    "id": 28,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "India",
@@ -482,7 +424,7 @@
     "url": "https://www.adzuna.in/details/4676936483?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 33,
+    "id": 29,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -500,7 +442,7 @@
     "url": "https://www.adzuna.in/details/5916889704?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 34,
+    "id": 30,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -516,7 +458,7 @@
     "url": "https://www.adzuna.in/details/3949356918?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 35,
+    "id": 31,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Delhi NCR",
@@ -530,7 +472,7 @@
     "url": "https://www.adzuna.in/details/5923289093?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 36,
+    "id": 32,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Mumbai",
@@ -544,7 +486,7 @@
     "url": "https://www.adzuna.in/details/1171507734?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 37,
+    "id": 33,
     "role": "ML Engineer",
     "level": "Senior",
     "city": "Hyderabad",
@@ -558,7 +500,7 @@
     "url": "https://www.adzuna.in/details/5916908986?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 38,
+    "id": 34,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "India",
@@ -572,7 +514,7 @@
     "url": "https://www.adzuna.in/details/4878673281?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 39,
+    "id": 35,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Chennai",
@@ -586,7 +528,7 @@
     "url": "https://www.adzuna.in/details/3044590237?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 40,
+    "id": 36,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Pune",
@@ -600,7 +542,7 @@
     "url": "https://www.adzuna.in/details/3332673255?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 41,
+    "id": 37,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "India",
@@ -614,7 +556,7 @@
     "url": "https://www.adzuna.in/details/5788472875?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 42,
+    "id": 38,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "India",
@@ -628,7 +570,7 @@
     "url": "https://www.adzuna.in/details/5918845043?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 43,
+    "id": 39,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "India",
@@ -642,7 +584,7 @@
     "url": "https://www.adzuna.in/details/5918845469?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 44,
+    "id": 40,
     "role": "ML Engineer",
     "level": "Senior",
     "city": "Bangalore",
@@ -656,7 +598,7 @@
     "url": "https://www.adzuna.in/details/2549478979?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 45,
+    "id": 41,
     "role": "ML Engineer",
     "level": "Senior",
     "city": "India",
@@ -674,7 +616,7 @@
     "url": "https://www.adzuna.in/details/5625766940?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 46,
+    "id": 42,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Mumbai",
@@ -688,7 +630,7 @@
     "url": "https://www.adzuna.in/details/1398819281?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 47,
+    "id": 43,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "India",
@@ -702,7 +644,7 @@
     "url": "https://www.adzuna.in/details/2833106061?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 48,
+    "id": 44,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Delhi NCR",
@@ -716,7 +658,7 @@
     "url": "https://www.adzuna.in/details/1844548865?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 49,
+    "id": 45,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -730,7 +672,7 @@
     "url": "https://www.adzuna.in/details/2042125548?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 50,
+    "id": 46,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -744,7 +686,7 @@
     "url": "https://www.adzuna.in/details/2177266537?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 51,
+    "id": 47,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Bangalore",
@@ -758,7 +700,7 @@
     "url": "https://www.adzuna.in/details/1171508972?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 52,
+    "id": 48,
     "role": "ML Engineer",
     "level": "Mid",
     "city": "Mumbai",
@@ -772,7 +714,7 @@
     "url": "https://www.adzuna.in/details/4559411206?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 53,
+    "id": 49,
     "role": "ML Engineer",
     "level": "Senior",
     "city": "Mumbai",
@@ -786,7 +728,21 @@
     "url": "https://www.adzuna.in/details/4596884479?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 54,
+    "id": 50,
+    "role": "ML Engineer",
+    "level": "Mid",
+    "city": "Chennai",
+    "month": 12,
+    "salary": 20.0,
+    "skills": [
+      "Python"
+    ],
+    "title": "Machine Learning Engineer",
+    "company": "AVE-Promagne Business Solutions LLP",
+    "url": "https://www.adzuna.in/details/4493479601?utm_medium=api&utm_source=7f74c8e5"
+  },
+  {
+    "id": 51,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "India",
@@ -800,7 +756,7 @@
     "url": "https://www.adzuna.in/details/5902287079?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 55,
+    "id": 52,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "India",
@@ -814,7 +770,7 @@
     "url": "https://www.adzuna.in/details/5977570759?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 56,
+    "id": 53,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Coimbatore",
@@ -828,7 +784,7 @@
     "url": "https://www.adzuna.in/details/5962476667?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 57,
+    "id": 54,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Bangalore",
@@ -844,7 +800,7 @@
     "url": "https://www.adzuna.in/details/5976364638?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 58,
+    "id": 55,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Pune",
@@ -858,7 +814,7 @@
     "url": "https://www.adzuna.in/details/5916866370?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 59,
+    "id": 56,
     "role": "Data Scientist",
     "level": "Mid",
     "city": "Mumbai",
@@ -872,7 +828,7 @@
     "url": "https://www.adzuna.in/details/4803838914?utm_medium=api&utm_source=7f74c8e5"
   },
   {
-    "id": 60,
+    "id": 57,
     "role": "Data Scientist",
     "level": "Senior",
     "city": "Bangalore",
@@ -884,222 +840,5 @@
     "title": "Data Scientist",
     "company": "AVE-Promagne Business Solutions LLP",
     "url": "https://www.adzuna.in/details/4493479600?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 61,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "India",
-    "month": 4,
-    "salary": 20.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "Quenzo Tech",
-    "url": "https://www.adzuna.in/details/5120471599?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 62,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "Bangalore",
-    "month": 7,
-    "salary": 20.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "Kaplan",
-    "url": "https://www.adzuna.in/details/2318122072?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 63,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "Bangalore",
-    "month": 11,
-    "salary": 60.0,
-    "skills": [
-      "RAG Pipelines"
-    ],
-    "title": "Data Scientist",
-    "company": "Magna Hire Workspace",
-    "url": "https://www.adzuna.in/details/5970285569?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 64,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "India",
-    "month": 9,
-    "salary": 30.0,
-    "skills": [
-      "RAG Pipelines",
-      "Statistics"
-    ],
-    "title": "Data Scientist",
-    "company": "Carsome",
-    "url": "https://www.adzuna.in/details/2461074337?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 65,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Pune",
-    "month": 7,
-    "salary": 50.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "Kavayah People Consulting",
-    "url": "https://www.adzuna.in/details/2349832292?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 66,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "Pune",
-    "month": 2,
-    "salary": 15.0,
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "title": "Data Scientist",
-    "company": "Symansys Technologies India Pvt Ltd",
-    "url": "https://www.adzuna.in/details/2927156051?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 67,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Bangalore",
-    "month": 10,
-    "salary": 30.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "LodgIQ",
-    "url": "https://www.adzuna.in/details/2536790415?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 68,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Delhi NCR",
-    "month": 9,
-    "salary": 30.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "Insurity Solutions India Private Limited",
-    "url": "https://www.adzuna.in/details/5890494566?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 69,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Bangalore",
-    "month": 3,
-    "salary": 21.0,
-    "skills": [
-      "Git"
-    ],
-    "title": "Data Scientist",
-    "company": "upGrad",
-    "url": "https://www.adzuna.in/details/2992079462?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 70,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "Hyderabad",
-    "month": 6,
-    "salary": 26.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "VyTCDC",
-    "url": "https://www.adzuna.in/details/5255506987?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 71,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Bangalore",
-    "month": 10,
-    "salary": 15.0,
-    "skills": [
-      "Python",
-      "LangChain",
-      "RAG Pipelines",
-      "Vector Databases",
-      "Agentic AI / LangGraph"
-    ],
-    "title": "Data Scientist",
-    "company": "VY SYSTEMS PRIVATE LIMITED",
-    "url": "https://www.adzuna.in/details/5905444031?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 72,
-    "role": "Data Scientist",
-    "level": "Senior",
-    "city": "Bangalore",
-    "month": 10,
-    "salary": 15.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "NAM Info Pvt Ltd",
-    "url": "https://www.adzuna.in/details/5944445238?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 73,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Delhi NCR",
-    "month": 10,
-    "salary": 24.0,
-    "skills": [
-      "Python"
-    ],
-    "title": "Data Scientist",
-    "company": "Econolytics",
-    "url": "https://www.adzuna.in/details/5925676284?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 74,
-    "role": "Data Scientist",
-    "level": "Mid",
-    "city": "Hyderabad",
-    "month": 12,
-    "salary": 3.0,
-    "skills": [
-      "Python",
-      "Git"
-    ],
-    "title": "Data scientist",
-    "company": "SocialPrachar.com",
-    "url": "https://www.adzuna.in/details/2773784069?utm_medium=api&utm_source=7f74c8e5"
-  },
-  {
-    "id": 75,
-    "role": "Data Scientist",
-    "level": "Fresher",
-    "city": "Bangalore",
-    "month": 9,
-    "salary": 24.0,
-    "skills": [
-      "RAG Pipelines"
-    ],
-    "title": "Data Scientist",
-    "company": "Hashone careers",
-    "url": "https://www.adzuna.in/details/5404307320?utm_medium=api&utm_source=7f74c8e5"
   }
 ]
